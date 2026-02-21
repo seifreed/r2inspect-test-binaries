@@ -1,0 +1,30 @@
+README
+======
+
+This repository stores binary fixtures used by the r2inspect test and
+performance suites.
+
+The goal is to keep reproducible binary test data separated from the main
+source repository.
+
+Directory layout
+----------------
+
+ * pe/      : PE binaries
+ * elf/     : ELF binaries
+ * mach0/   : Mach-O binaries
+ * edge/    : malformed/edge-case binaries
+
+Usage in CI
+-----------
+
+The r2inspect CI clones this repository and copies required fixture names into
+`samples/fixtures/` before running tests.
+
+Requirements
+------------
+
+No build requirements are needed to consume fixtures.
+
+For fixture maintenance, use standard git tooling and preserve original
+filenames referenced by tests.
